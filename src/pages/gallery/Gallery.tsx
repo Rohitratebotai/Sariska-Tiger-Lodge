@@ -58,7 +58,7 @@ const Gallery = () => {
                                     <img
                                         src={img.src}
                                         alt={img.alt}
-                                        className="rounded-xl w-[80vw] h-[40vh] md:h-[60vh] object-cover"
+                                        className="rounded-xl w-[90vw] md:w-[80vw] h-[30vh] md:h-[60vh] object-cover"
                                     />
 
                                     {/* Gradient overlay directly in the container */}

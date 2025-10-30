@@ -2,7 +2,7 @@ import Banner from "../../components/CommonComponents/banner/Banner"
 import BannerImg from '../../assets/image2.jpg'
 import amenitiesBg from '../../assets/image.jpg'
 import { Swiper, SwiperSlide } from "swiper/react";
-import { Navigation } from "swiper/modules";
+import { Autoplay, Navigation } from "swiper/modules";
 
 const images = [
     { src: BannerImg, alt: "Banner Image" },
@@ -28,9 +28,13 @@ const Offers = () => {
                  py-14 font-semibold text-primary">OFFERS AT TREES N TIGERS, SARISKA</span>
                 <div className="relative w-full pl-10 md:pl-40 mx-auto">
                     <Swiper
-                        modules={[Navigation]}
+                        modules={[Navigation, Autoplay]}
+                        autoplay={{
+                            delay: 3000,
+                            disableOnInteraction: false,
+                        }}
                         slidesPerView={1.5}
-                        spaceBetween={24}
+                        spaceBetween={8}
                         loop={true}
                         navigation={{
                             nextEl: ".custom-swiper-next",
@@ -53,7 +57,7 @@ const Offers = () => {
                                     <img
                                         src={img.src}
                                         alt={img.alt}
-                                        className="rounded-xl w-[80vw] h-[40vh] md:h-[60vh] object-cover"
+                                        className="rounded-xl w-[90vw] md:w-[80vw] h-[30vh] md:h-[60vh] object-cover"
                                     />
 
                                     {/* Gradient overlay directly in the container */}

@@ -55,14 +55,14 @@ const TheLodge = () => {
                                     <img
                                         src={img.src}
                                         alt={img.alt}
-                                        className="rounded-xl w-[100%] h-[80vh] object-cover"
+                                        className="rounded-xl w-[100%] h-[50vh] md:h-[80vh] object-cover"
                                     />
                                 </div>
                             </SwiperSlide>
                         ))}
 
                         {/* Navigation Buttons */}
-                        <div className="absolute md:top-[45%] justify-between w-full flex gap-4 z-30">
+                        <div className="absolute md:top-[45%] justify-end md:justify-between w-full flex gap-4 z-30">
                             <button className="custom-swiper-prev bg-gray-300 text-black shadow-lg rounded-full w-14 h-14 flex items-center justify-center  hover:bg-gray-400/80 transition">
                                 <svg width="20" height="20" fill="none" stroke="currentColor" strokeWidth="2">
                                     <path d="M13 17l-5-5 5-5" />

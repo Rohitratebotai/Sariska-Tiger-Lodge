@@ -27,7 +27,7 @@ const InfoSection: React.FC<InfoSectionProps> = ({
                 <img
                     src={imageSrc}
                     alt={title}
-                    className={`w-full h-full object-cover ${imageOnRight
+                    className={`w-full h-[32vh] sm:h-full object-cover ${imageOnRight
                             ? " md:rounded-r-2xl"
                             : " md:rounded-l-2xl"
                         }`}

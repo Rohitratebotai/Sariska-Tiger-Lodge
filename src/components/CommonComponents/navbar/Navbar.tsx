@@ -41,8 +41,8 @@ const Navbar = () => {
                 className={`fixed top-0 left-0 w-full z-50 transition-all duration-300 ${scrolled ? 'bg-primary shadow-lg' : 'bg-transparent'
                     }`}
             >
-                <div className="flex w-full justify-between md:justify-center items-center py-2 px-2">
-                    <div className="flex-1 flex justify-center md:justify-end items-center">
+                <div className="flex w-full justify-between md:justify-center items-center py-4 md:py-2 px-6 md:px-3">
+                    <div className="flex-1 flex justify-start md:justify-end items-center">
                         {/* logo */}
                         <div>
                             <img
@@ -61,7 +61,7 @@ const Navbar = () => {
                         </div>
                     </div>
                     {/* Mobile Menu Button */}
-                    <div className='flex-1 md:hidden flex justify-center items-center'>
+                    <div className='flex-1 md:hidden flex justify-end items-center'>
                         <button
                             className="md:hidden text-white text-2xl"
                             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
@@ -117,8 +117,8 @@ const Navbar = () => {
 
             {/* Mobile Menu */}
             <div
-                className={`fixed top-0 left-0 h-full w-96 bg-primary z-50 transform transition-transform duration-300 lg:hidden 
-                    ${mobileMenuOpen ? 'translate-x-0' : 'translate-x-full'}
+                className={`fixed top-0 left-0 h-full w-full bg-primary z-50 transform transition-transform duration-300 lg:hidden 
+                    ${mobileMenuOpen ? 'translate-x-[0vw]' : 'translate-x-[100vw]'}
                     `}
             >
                 <div className="flex flex-col h-full">

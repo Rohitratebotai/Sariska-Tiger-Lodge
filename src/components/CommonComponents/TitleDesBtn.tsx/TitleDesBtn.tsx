@@ -58,7 +58,7 @@ const TitleDesBtn: React.FC<HeroSectionProps> = ({
                 {primaryBtnText && (
                     <button
                         onClick={onPrimaryClick}
-                        className="rounded-full border-2 border-primary px-10 py-4 text-primary font-bold text-lg font-montserrat hover:bg-primary hover:text-white transition"
+                        className="rounded-full border-2 border-primary px-3 py-3 md:px-10 md:py-4 text-primary font-bold text-lg font-montserrat hover:bg-primary hover:text-white transition"
                     >
                         {primaryBtnText}
                     </button>
@@ -67,7 +67,7 @@ const TitleDesBtn: React.FC<HeroSectionProps> = ({
                 {secondaryBtnText && (
                     <button
                         onClick={onSecondaryClick}
-                        className="rounded-full bg-primary px-10 py-4 text-white font-bold text-lg font-montserrat hover:bg-[#163021] transition"
+                        className="rounded-full bg-primary px-6 py-3 md:px-10 md:py-4 text-white font-bold text-lg font-montserrat hover:bg-[#163021] transition"
                     >
                         {secondaryBtnText}
                     </button>

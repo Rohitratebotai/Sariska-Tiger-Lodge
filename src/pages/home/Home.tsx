@@ -15,6 +15,7 @@ import Homepage_Testimonial from "././HomePage_Testimonial";
 import { FaLocationDot } from "react-icons/fa6";
 import TitleDesBtn from "../../components/CommonComponents/TitleDesBtn.tsx/TitleDesBtn";
 import InfoSection from "../../components/CommonComponents/ImageInfoSection/ImageInfoSection";
+import { IoLogoWhatsapp } from "react-icons/io";
 
 interface SlideData {
     id: number;
@@ -130,6 +131,14 @@ const Home = () => {
 
     return (
         <section className="flex flex-col gap-14">
+            <a
+                className="fixed z-50 bg-white rounded-full right-6 bottom-28 text-5xl text-green-500"
+                href="https://wa.me/911234567890"
+                target="_blank"
+                rel="noopener noreferrer"
+            >
+                <IoLogoWhatsapp />
+            </a>
             <div>
                 <Banner image={bannerImg} height="100vh" />
             </div>
@@ -147,7 +156,7 @@ const Home = () => {
 
             {/* Backgorund Amenities Section */}
             <div
-                className="relative rounded-2xl overflow-y-hidden px-20 shadow-lg w-[80vw] mx-auto"
+                className="relative rounded-2xl overflow-y-hidden px-10 md:px-20  shadow-lg w-[90vw] md:w-[80vw] mx-auto"
                 style={{
                     backgroundImage: `url(${amenitiesBg})`,
                     backgroundSize: "cover",
@@ -182,7 +191,11 @@ const Home = () => {
             <section className="">
                 <div className="relative w-full pl-10 md:pl-40 mx-auto">
                     <Swiper
-                        modules={[Navigation]}
+                        modules={[Navigation, Autoplay]}
+                        autoplay={{
+                            delay: 3000,
+                            disableOnInteraction: false,
+                        }}
                         slidesPerView={1.5}
                         spaceBetween={24}
                         loop={true}
@@ -302,7 +315,7 @@ const Home = () => {
                                     <img
                                         src={img.src}
                                         alt={img.alt}
-                                        className="rounded-xl w-[100%] h-[80vh] object-cover"
+                                        className="rounded-xl w-[100%] h-[50vh] md:h-[80vh] object-cover"
                                     />
 
                                 </div>
@@ -384,7 +397,6 @@ const Home = () => {
 
             {/* wild tail slider  */}
             <section className="relative py-10 lg:py-20 flex justify-center items-center overflow-hidden">
-                <span className=""> Title </span>
                 <div className=" h-fit  w-[90vw] lg:w-[120vw] ">
                     <Swiper
                         modules={[Navigation, Autoplay]}
