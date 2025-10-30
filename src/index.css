@@ -1,0 +1,13 @@
+@import "tailwindcss";
+
+@theme {
+  --color-primary: #254837;
+  --font-family-montserrat: 'Montserrat', sans-serif;
+}
+
+@import "swiper/css";
+@import "swiper/css/navigation";
+
+body {
+  font-family: var(--font-family-montserrat);
+}
