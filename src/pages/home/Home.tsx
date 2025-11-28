@@ -1,6 +1,13 @@
 import Banner from "../../components/CommonComponents/banner/Banner";
-import bannerImg from '../../assets/bannerImage.jpg';
-import amenitiesBg from '../../assets/image.jpg';
+import bannerImg from '../../assets/property_images/img_9.jpeg';
+import amenitiesBg from '../../assets/property_images/img_6.jpeg';
+import img1 from '../../assets/property_images/img_4.jpeg';
+import img2 from '../../assets/property_images/img_5.jpeg';
+import img3 from '../../assets/property_images/img_7.jpeg';
+import img4 from '../../assets/property_images/img_8.jpeg';
+import img5 from '../../assets/property_images/img_2.jpeg';
+import img6 from '../../assets/property_images/img_3.jpeg';
+
 
 import { GiCampfire, GiPawPrint, GiJeep, GiMeal, GiWaveSurfer } from "react-icons/gi";
 import { GiForestCamp, GiBinoculars, GiKnifeFork } from 'react-icons/gi';
@@ -28,42 +35,42 @@ interface SlideData {
 const slides: SlideData[] = [
     {
         id: 1,
-        image: bannerImg,
+        image: img1,
         title: "TIMELESS WEDDINGS",
         description:
             "Celebrate love amidst nature’s embrace — a perfect blend of elegance, intimacy, and scenic beauty for your dream wedding in Karjat.",
     },
     {
         id: 2,
-        image: amenitiesBg,
+        image: img2,
         title: "BLISSFUL GETAWAYS",
         description:
             "Escape the city chaos and immerse yourself in serene landscapes, cozy stays, and soulful moments at Vrindaa Retreat.",
     },
     {
         id: 3,
-        image: bannerImg,
+        image: img3,
         title: "DAYCATIONS & RETREATS",
         description:
             "Whether it’s a quick day-out with friends or a rejuvenating wellness retreat, Vrindaa offers experiences that refresh your body and mind.",
     },
     {
         id: 4,
-        image: amenitiesBg,
+        image: img4,
         title: "FAMILY CELEBRATIONS",
         description:
             "From birthdays to anniversaries, our spacious retreat with gardens, pool, and open-air spaces is perfect for hosting cherished family moments.",
     },
     {
         id: 5,
-        image: bannerImg,
+        image: img5,
         title: "GROUP ESCAPES",
         description:
             "Reconnect with your favorite people — enjoy cricket matches, bonfire nights, and chef-crafted meals under the stars.",
     },
     {
         id: 6,
-        image: amenitiesBg,
+        image: img6,
         title: "CORPORATE RETREATS",
         description:
             "A refreshing venue for team outings and offsites — where productivity meets peace in the lap of nature.",
@@ -98,14 +105,14 @@ const amenities = [
 ];
 
 const images = [
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
+    { src: img1, alt: "Banner Image" },
+    { src: img2, alt: "Amenities Background" },
+    { src: img3, alt: "Banner Image" },
+    { src: img4, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
 ];
 
 const parallaxamenities = [
@@ -133,7 +140,7 @@ const Home = () => {
         <section className="flex flex-col gap-14">
             <a
                 className="fixed z-50 bg-white rounded-full right-6 bottom-28 text-5xl text-green-500"
-                href="https://wa.me/911234567890"
+                href="https://wa.me/8188811211"
                 target="_blank"
                 rel="noopener noreferrer"
             >
@@ -145,8 +152,8 @@ const Home = () => {
 
             {/* ✅ Replaced static text with reusable TitleDesBtn */}
             <TitleDesBtn
-                title="EXPLORE NATURE’S MAJESTY AT TREES N TIGERS, SARISKA"
-                description="Nestled in the embrace of Aravalli Ranges, lush green surroundings and serene lily ponds, our safari lodge at Sariska is an exclusive retreat for family & friends just 2 hours away from Jaipur and 4 hours from Delhi..."
+                title="EXPLORE NATURE’S MAJESTY AT SARISKA TIGER LODGE"
+                description="Nestled at the foothills of the Aravalli Range and surrounded by lush greenery, tranquil landscapes, and serene lily ponds, Sariska Tiger Lodge offers an exclusive wilderness retreat for families and friends. Located just 2 hours from Jaipur and 4 hours from Delhi, our charming cottage-style stay brings you closer to nature, wildlife, and the raw beauty of Sariska..."
                 imageSrc="/src/assets/logo.png"
                 primaryBtnText="LEARN MORE"
                 secondaryBtnText="BOOK NOW"
@@ -182,7 +189,7 @@ const Home = () => {
             {/* ✅ Accommodation Section */}
             <TitleDesBtn
                 title="ACCOMMODATION"
-                description="Spread across 10 bighas of land, every room at the lodges gives a view of the Aravalli ranges, ensuring serenity and tranquillity during your stay. Choose from Safari Tents, Cottages, and Family Suites with Private Pools — ideal for family holidays or a relaxing escape with friends."
+                description="Spread across lush green landscapes near the Aravalli ranges, every cottage at Sariska Tiger Lodge is designed to offer peace, comfort, and a close connection with nature. Enjoy spacious interiors, scenic views, and modern amenities — perfect for family getaways, romantic escapes, or a tranquil retreat with friends."
                 primaryBtnText="VIEW ALL STAYS"
                 secondaryBtnText="BOOK NOW"
             />
@@ -255,7 +262,7 @@ const Home = () => {
             {/* ✅ Experiences Section */}
             <TitleDesBtn
                 title="EXPERIENCES"
-                description="Our safari lodge at Sariska curates enriching experiences in the wild — designed around guest preferences and supported by our dedicated teams."
+                description="At Sariska Tiger Lodge, we curate immersive and memorable experiences inspired by the wilderness around us. From guided nature walks and jungle safaris to peaceful moments by the lily ponds, every experience is thoughtfully crafted to match your interests and enhance your stay in the heart of nature."
                 primaryBtnText="LEARN MORE"
             />
 
@@ -350,7 +357,7 @@ const Home = () => {
             {/* Image on Left */}
             <InfoSection
                 title="Dining"
-                description="Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams."
+                description="Indulge in a wholesome dining experience at Sariska Tiger Lodge, where every meal is crafted with fresh ingredients and authentic flavours. Enjoy regional Rajasthani cuisine along with a selection of Indian and continental dishes, all prepared with care by our dedicated culinary team to complement your stay in the wilderness."
                 buttonText="Learn More"
                 imageSrc={bannerImg}
             />
@@ -372,7 +379,7 @@ const Home = () => {
                         </h1>
                     </div>
                     <p className="text-base md:text-xl text-primary font-montserrat leading-relaxed">
-                        Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams.
+                        Discover the best of Sariska with a variety of scenic and cultural attractions located close to Sariska Tiger Lodge. From ancient temples and wildlife spots to panoramic viewpoints and serene natural trails, each location offers a unique glimpse into the charm and heritage of the region.
                     </p>
                     <div className="flex flex-col md:flex-row justify-center">
                         <a
@@ -482,7 +489,7 @@ const Home = () => {
                         <div>
                             <h3 className="font-semibold text-lg text-gray-800">Reach Us</h3>
                             <p className="text-green-800 text-sm mt-1">
-                                sales@treesntigers.com
+                                sgmprojectsinc@gmail.com
                             </p>
                         </div>
                     </div>
@@ -495,7 +502,7 @@ const Home = () => {
                         <div>
                             <h3 className="font-semibold text-lg text-gray-800">Call Us</h3>
                             <p className="text-gray-700 text-sm mt-1">
-                                +91 96 8059 3593 (Sariska)
+                                +91 81 8881 1211 (Sariska)
                             </p>
                         </div>
                     </div>

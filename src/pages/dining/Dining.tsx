@@ -1,7 +1,8 @@
 import Banner from '../../components/CommonComponents/banner/Banner'
-import BannerImg from '../../assets/image.jpg'
+import BannerImg from '../../assets/property_images/img_10.jpeg'
 import InfoSection from '../../components/CommonComponents/ImageInfoSection/ImageInfoSection'
 import { FaBookOpen, FaAppleAlt, FaLeaf, FaUtensils } from "react-icons/fa";
+import img1 from '../../assets/property_images/img_13.jpeg'
 
 type Feature = {
     icon: any;
@@ -45,10 +46,11 @@ const Dining = () => {
 
             <InfoSection
                 title="Dining"
-                description="Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams."
+                description="Experience wholesome and flavourful meals at Sariska Tiger Lodge, where every dish is prepared with fresh ingredients and a touch of authentic Rajasthani hospitality. From regional delicacies to comforting Indian and continental options, our dining experiences are crafted to complement the serene atmosphere of the wilderness."
                 buttonText="Contact Us"
-                imageSrc={BannerImg}
+                imageSrc={img1}
             />
+
         </section>
     )
 }

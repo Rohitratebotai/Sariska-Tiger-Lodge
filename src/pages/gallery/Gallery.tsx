@@ -1,19 +1,25 @@
 import TitleDesBtn from '../../components/CommonComponents/TitleDesBtn.tsx/TitleDesBtn'
 import Banner from '../../components/CommonComponents/banner/Banner'
-import amenitiesBg from '../../assets/image.jpg'
-import BannerImg from '../../assets/image2.jpg'
+// import amenitiesBg from '../../assets/image.jpg'
+import BannerImg from '../../assets/property_images/img_3.jpeg'
 import { Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
+import img1 from '../../assets/property_images/img_4.jpeg';
+import img2 from '../../assets/property_images/img_5.jpeg';
+import img3 from '../../assets/property_images/img_7.jpeg';
+import img4 from '../../assets/property_images/img_8.jpeg';
+import img5 from '../../assets/property_images/img_2.jpeg';
+import img6 from '../../assets/property_images/img_3.jpeg';
 
 const images = [
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
+    { src: img1, alt: "Banner Image" },
+    { src: img2, alt: "Amenities Background" },
+    { src: img3, alt: "Banner Image" },
+    { src: img4, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
 ];
 
 const Gallery = () => {
@@ -25,7 +31,7 @@ const Gallery = () => {
 
             <TitleDesBtn
                 title="WHAT TO SEE AND DO AT SARISKA"
-                description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Illum, consectetur eum rem ipsum vel suscipit porro cum, praesentium doloribus harum ipsam quod voluptatibus perspiciatis laboriosam dolorem vitae aliquid cupiditate impedit molestiae nobis nisi. Quia aspernatur assumenda natus, debitis aliquid dolores!"
+                description="From thrilling jungle safaris and ancient temples to serene lakes and scenic viewpoints, Sariska offers a rich blend of nature, adventure, and heritage. Explore the diverse attractions surrounding Sariska Tiger Lodge and experience the timeless charm of Rajasthan’s wilderness."
                 primaryBtnText="Contact Us"
             />
 

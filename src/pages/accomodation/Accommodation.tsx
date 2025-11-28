@@ -1,9 +1,9 @@
 import Banner from "../../components/CommonComponents/banner/Banner"
-import BannerImg from '../../assets/image2.jpg'
+import BannerImg from '../../assets/property_images/img_5.jpeg'
 import TitleDesBtn from "../../components/CommonComponents/TitleDesBtn.tsx/TitleDesBtn"
 import InfoSection from "../../components/CommonComponents/ImageInfoSection/ImageInfoSection"
-import Img from '../../assets/bannerImage.jpg'
-import Img2 from '../../assets/image.jpg'
+import Img from '../../assets/property_images/img_9.jpeg'
+import Img2 from '../../assets/property_images/img_4.jpeg'
 
 
 const Accommodation = () => {
@@ -14,40 +14,45 @@ const Accommodation = () => {
             </div>
             <div>
                 <TitleDesBtn
-                    title="ACCOMMODATION "
-                    description="Lorem ipsum dolor sit amet consectetur adipisicing elit. Enim earum quis aperiam reprehenderit sint labore, minima consequatur pariatur. Praesentium, incidunt."
+                    title="ACCOMMODATION"
+                    description="Sariska Tiger Lodge offers a blend of comfort and wilderness through thoughtfully designed cottages, safari tents, and an exclusive family suite with a private pool. Each stay ensures privacy, warmth, and breathtaking views of the Aravalli landscape."
                 />
+
             </div>
             {/* Image on Left */}
             <InfoSection
-                title="Dining"
-                description="Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams."
+                title="Cottages"
+                description="Our spacious cottages are designed to offer tranquillity and comfort while keeping you connected to nature. Each cottage features a private courtyard, warm interiors, and scenic views — perfect for families, couples, or anyone seeking a peaceful escape in the wilderness."
                 buttonText="Learn More"
                 imageSrc={Img}
             />
+
             {/* Image on right */}
             <InfoSection
-                title="Dining"
-                description="Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams."
+                title="Family Suite with Private Pool"
+                description="The exclusive family suite is a premium accommodation option ideal for groups and large families. Equipped with a private pool, generous living spaces, and complete privacy, it can comfortably host up to six adults for a luxurious yet nature-immersed stay."
                 buttonText="Learn More"
                 imageSrc={BannerImg}
                 imageOnRight
             />
+
             {/* Image on Left */}
             <InfoSection
-                title="Dining"
-                description="Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams."
+                title="Safari Tents"
+                description="For those looking to truly experience the wild, our safari tents offer an enchanting stay. Each tent includes a private deck, comfortable bedding, and a rustic ambience, bringing you closer to the sights and sounds of Sariska’s natural beauty."
                 buttonText="Learn More"
                 imageSrc={Img}
             />
+
             {/* Image on right */}
             <InfoSection
-                title="Dining"
-                description="Our safari lodge at Sariska aims at curating enriching experiences in the wild. Designed around guest preferences, these memorable experiences are supported by our dedicated teams."
+                title="Facilities & Amenities"
+                description="From a refreshing swimming pool and recreational spaces to guided nature walks and starlit dinners, Sariska Tiger Lodge offers a range of facilities designed to elevate your stay. Enjoy warm hospitality, homely comforts, and seamless experiences throughout your visit."
                 buttonText="Learn More"
                 imageSrc={Img2}
                 imageOnRight
             />
+
 
         </section>
     )

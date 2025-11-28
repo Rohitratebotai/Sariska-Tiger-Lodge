@@ -1,7 +1,11 @@
 import Banner from '../../components/CommonComponents/banner/Banner'
-import BannerImg from '../../assets/image.jpg'
-import img1 from '../../assets/image2.jpg'
-import img2 from '../../assets/image.jpg'
+import BannerImg from '../../assets/property_images/img_13.jpeg'
+import img1 from '../../assets/property_images/img_1.jpeg'
+import img2 from '../../assets/property_images/img_12.jpeg'
+import img3 from '../../assets/property_images/img_10.jpeg'
+import img4 from '../../assets/property_images/img_11.jpeg'
+import img5 from '../../assets/property_images/img_9.jpeg'
+import img6 from '../../assets/property_images/img_2.jpeg'
 import TitleDesBtn from '../../components/CommonComponents/TitleDesBtn.tsx/TitleDesBtn';
 
 type Experience = {
@@ -14,48 +18,46 @@ const experiences: Experience[] = [
     {
         title: "BONFIRE NIGHTS",
         description:
-            "Evenings made extra special with cosy bonfire tales during cold winter nights while gazing at the starry sky.",
+            "Unwind under the starlit Sariska sky as you gather around a warm bonfire. Enjoy conversations, music, and the soothing wilderness ambience—perfect for chilly evenings.",
         image: BannerImg,
     },
     {
         title: "BUSH DINNERS",
         description:
-            "Experience exquisite private dining to make you reminisce about the good times amidst the wild calls of nature.",
+            "Indulge in a unique outdoor dining experience surrounded by nature. Our bush dinners are crafted to offer privacy, warmth, and unforgettable moments amidst the wilderness.",
         image: img1,
     },
     {
         title: "GUIDED NATURE TRAILS",
         description:
-            "Guided nature walks to reconnect with Nature. The diversity of fauna and flora in this unique concession truly comes alive when viewed on foot.",
+            "Explore the rich flora and fauna of Sariska with our guided nature walks. Discover hidden trails, spot birds, and reconnect with nature at your own pace.",
         image: img2,
     },
     {
-        title: "BONFIRE NIGHTS",
+        title: "SUNSET POINTS",
         description:
-            "Evenings made extra special with cosy bonfire tales during cold winter nights while gazing at the starry sky.",
-        image: BannerImg,
+            "Witness breathtaking views of the Aravalli ranges as the sky transforms with evening colors. A perfect experience for photography lovers and peaceful evening seekers.",
+        image: img4,
     },
     {
-        title: "BUSH DINNERS",
+        title: "PRIVATE DINING EXPERIENCES",
         description:
-            "Experience exquisite private dining to make you reminisce about the good times amidst the wild calls of nature.",
-        image: img1,
+            "Enjoy a beautifully curated private dining setup—ideal for couples, celebrations, or families seeking a personalised culinary moment in nature.",
+        image: img3,
     },
     {
-        title: "GUIDED NATURE TRAILS",
+        title: "JUNGLE BIRDING",
         description:
-            "Guided nature walks to reconnect with Nature. The diversity of fauna and flora in this unique concession truly comes alive when viewed on foot.",
-        image: img2,
+            "Sariska is home to a stunning variety of resident and migratory birds. Our guided bird-watching sessions help you spot rare species in their natural habitat.",
+        image: img5,
     },
     {
-        title: "BUSH DINNERS",
+        title: "WILDERNESS PICNICS",
         description:
-            "Experience exquisite private dining to make you reminisce about the good times amidst the wild calls of nature.",
-        image: img1,
+            "Spend a relaxed afternoon with a curated picnic basket at scenic spots around the lodge. Perfect for families and groups seeking a peaceful nature escape.",
+        image: img6,
     },
 ];
-
-
 
 const Experiences: React.FC = () => {
     return (

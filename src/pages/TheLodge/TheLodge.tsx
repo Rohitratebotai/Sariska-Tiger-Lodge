@@ -1,20 +1,26 @@
 import Banner from "../../components/CommonComponents/banner/Banner"
-import bannerImg from "../../assets/image.jpg"
-import amenitiesBg from '../../assets/bannerImage.jpg'
+import bannerImg from "../../assets/property_images/img_12.jpeg"
+// import amenitiesBg from '../../assets/bannerImage.jpg'
 import TitleDesBtn from "../../components/CommonComponents/TitleDesBtn.tsx/TitleDesBtn"
+import img1 from '../../assets/property_images/img_10.jpeg';
+import img2 from '../../assets/property_images/img_2.jpeg';
+import img3 from '../../assets/property_images/img_1.jpeg';
+import img4 from '../../assets/property_images/img_12.jpeg';
+import img5 from '../../assets/property_images/img_9.jpeg';
+import img6 from '../../assets/property_images/img_3.jpeg';
 
 import { Navigation } from "swiper/modules";
 import { Swiper, SwiperSlide } from "swiper/react";
 
 const images = [
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: bannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
+    { src: img1, alt: "Banner Image" },
+    { src: img2, alt: "Amenities Background" },
+    { src: img3, alt: "Banner Image" },
+    { src: img4, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
 ];
 
 const TheLodge = () => {
@@ -26,7 +32,7 @@ const TheLodge = () => {
 
             <TitleDesBtn
                 title="The Stay"
-                description="Lorem ipsum dolor sit amet consectetur, adipisicing elit. Excepturi iure modi repudiandae deleniti natus? Impedit tenetur dicta fugit atque sint molestiae, labore repudiandae possimus modi ex minima ab tempore dolore!..."
+                description="Experience comfort, nature, and serenity at Sariska Tiger Lodge. Our thoughtfully designed cottages offer spacious interiors, warm earthy tones, and beautiful views of the surrounding Aravalli landscapes. Whether you're here for adventure, relaxation, or quality time with loved ones, your stay promises peace, privacy, and an authentic wilderness charm..."
                 imageSrc="/src/assets/logo.png"
                 secondaryBtnText="BOOK NOW"
                 onPrimaryClick={() => alert('Learn More')}
@@ -82,18 +88,11 @@ const TheLodge = () => {
             <div className="px-4 md:px-20 max-w-7xl mx-auto flex justify-center text-left">
                 <div className="text-primary font-montserrat leading-relaxed text-lg md:text-xl space-y-6">
                     <p>
-                        20 luxurious accommodations in three different styles of experiencing the
-                        wilderness. 13 Cottages with open courtyards offering privacy. 1 family
-                        suite with a private pool offering the ultimate private experience and can
-                        accommodate up to six adults. 5 Safari tents with private decks offer an
-                        enchanting experience in the wilderness.
+                        Sariska Tiger Lodge offers a collection of thoughtfully designed stays, blending comfort with the raw beauty of the wilderness. Our accommodation includes 13 spacious cottages with private courtyards, 1 exclusive family suite featuring a private pool ideal for up to six adults, and 5 safari tents with private decks that deliver an intimate and immersive jungle experience.
                     </p>
 
                     <p>
-                        The absence of neighbouring lodges or thoroughfare creates an ideal setting
-                        for a peaceful and reflective time of relaxation and rejuvenation. We also
-                        offer our cherished guests guided nature walks, bird-watching experiences,
-                        and exquisite dinners with bonfires in the lap of nature.
+                        With no neighbouring lodges or external disturbances, the property ensures complete tranquillity—perfect for unwinding, reconnecting with nature, and enjoying uninterrupted relaxation. Guests can also indulge in guided nature walks, bird-watching trails, and alfresco dinners with bonfires under the starlit Sariska sky.
                     </p>
 
                     <div>
@@ -101,16 +100,32 @@ const TheLodge = () => {
                             Basic Amenities of the Lodge:
                         </h3>
                         <ul className="space-y-2 list-none text-base md:text-lg">
-                            <li>There is a swimming pool in the main camp.</li>
-                            <li>Activity area in the Main Camp.</li>
-                            <li>There is a television in the accommodations at the camp.</li>
-                            <li>
-                                Depending upon area coverage, there is a mobile phone signal.
-                            </li>
+                            <li>Swimming pool available at the main lodge.</li>
+                            <li>Dedicated activity and recreation area.</li>
+                            <li>Television provided in select accommodations.</li>
+                            <li>Mobile network availability varies based on coverage in the area.</li>
+                        </ul>
+                    </div>
+                    <div className="flex flex-col gap-4 justify-center items-start">
+                        <h3 className="font-bold uppercase text-base md:text-lg mb-3">
+                            Basic Amenities of the Lodge:
+                        </h3>
+                        <ul className="space-y-2 list-none text-base md:text-lg">
+                            <li>Well-maintained swimming pool at the main lodge for a refreshing retreat.</li>
+                            <li>Spacious activity and recreation area equipped for indoor games and leisure.</li>
+                            <li>Comfortable seating areas across the property for relaxation and reading.</li>
+                            <li>Televisions available in select cottages for entertainment.</li>
+                            <li>Complimentary Wi-Fi access in common areas (network strength may vary).</li>
+                            <li>Reliable mobile network in most zones, subject to area coverage.</li>
+                            <li>24/7 power backup ensuring uninterrupted comfort throughout your stay.</li>
+                            <li>Clean and hygienic washrooms with hot & cold water facilities.</li>
+                            <li>In-house dining serving freshly prepared meals throughout the day.</li>
+                            <li>Ample parking space within the lodge premises.</li>
                         </ul>
                     </div>
                 </div>
             </div>
+
 
         </section>
     )

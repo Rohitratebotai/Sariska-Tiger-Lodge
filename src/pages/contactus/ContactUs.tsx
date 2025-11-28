@@ -1,6 +1,6 @@
 import { FaLocationDot } from 'react-icons/fa6';
-import BannerImg from '../../assets/image2.jpg'
-import amenitiesBg from '../../assets/image.jpg'
+import BannerImg from '../../assets/property_images/img_5.jpeg'
+import amenitiesBg from '../../assets/property_images/img_8.jpeg'
 import Banner from '../../components/CommonComponents/banner/Banner'
 import { FaClock, FaPhoneAlt } from "react-icons/fa";
 
@@ -15,7 +15,7 @@ const ContactUs = () => {
 
             <section className="relative w-[100%] border-b-[2px] flex flex-col md:flex-row pb-8 px-4 md:px-20 overflow-hidden">
                 {/* Left Info Section */}
-                <div className="md:absolute right-[10%] top-[10%] flex flex-col justify-between gap-10 p-6 md:w-1/2">
+                <div className="md:absolute right-[10%] top-[10%] flex flex-col justify-between gap-14 p-6 md:w-1/2">
 
                     {/* Check-in & Check-out */}
                     <div className="flex items-start gap-4 bg-gray-100 p-4 rounded-lg">
@@ -40,7 +40,7 @@ const ContactUs = () => {
                         <div>
                             <h3 className="font-semibold text-lg text-gray-800">Reach Us</h3>
                             <p className="text-green-800 text-sm mt-1">
-                                sales@treesntigers.com
+                                sgmprojectsinc@gmail.com
                             </p>
                         </div>
                     </div>
@@ -53,14 +53,14 @@ const ContactUs = () => {
                         <div>
                             <h3 className="font-semibold text-lg text-gray-800">Call Us</h3>
                             <p className="text-gray-700 text-sm mt-1">
-                                +91 96 8059 3593
+                                +91 81 8881 1211
                             </p>
                         </div>
                     </div>
                 </div>
 
                 {/* Right Image Section */}
-                <div className="md:w-1/2 h-64 md:h-auto">
+                <div className="md:w-1/2 h-64 md:h-[80vh]">
                     <img
                         src={amenitiesBg}
                         alt="Resort view"

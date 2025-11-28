@@ -70,14 +70,14 @@ const Footer = () => {
                     <div className="flex-1 md:self-end flex flex-col gap-4 md:text-right text-center">
                         <div className="font-bold text-xl">ADDRESS</div>
                         <div className="mb-4 text-base leading-relaxed">
-                            Address Lorem, ipsum dolor.<br />
-                            Dubai - 301001
+                            Khasra No 1512, Talab, Tehl, Alwar.<br />
+                            Rajasthan - 301410
                         </div>
                         <div className="font-bold text-xl ">CALL FOR RESERVATIONS</div>
                         <div className="flex items-center justify-center md:justify-end gap-1 font-medium text-xl">
                             {/* Phone SVG */}
                             <IoCall />
-                            <span>+91 96 8059 3593</span>
+                            <span>+91 81 8881 1211</span>
                         </div>
                     </div>
                 </div>

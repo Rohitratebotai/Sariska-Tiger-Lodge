@@ -1,18 +1,24 @@
 import Banner from "../../components/CommonComponents/banner/Banner"
-import BannerImg from '../../assets/image2.jpg'
-import amenitiesBg from '../../assets/image.jpg'
+import BannerImg from '../../assets/property_images/img_1.jpeg'
+// import amenitiesBg from '../../assets/image.jpg'
 import { Swiper, SwiperSlide } from "swiper/react";
 import { Autoplay, Navigation } from "swiper/modules";
+import img1 from '../../assets/property_images/img_4.jpeg';
+import img2 from '../../assets/property_images/img_5.jpeg';
+import img3 from '../../assets/property_images/img_7.jpeg';
+import img4 from '../../assets/property_images/img_8.jpeg';
+import img5 from '../../assets/property_images/img_2.jpeg';
+import img6 from '../../assets/property_images/img_3.jpeg';
 
 const images = [
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
-    { src: BannerImg, alt: "Banner Image" },
-    { src: amenitiesBg, alt: "Amenities Background" },
+    { src: img1, alt: "Banner Image" },
+    { src: img2, alt: "Amenities Background" },
+    { src: img3, alt: "Banner Image" },
+    { src: img4, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
+    { src: img5, alt: "Banner Image" },
+    { src: img6, alt: "Amenities Background" },
 ];
 
 const Offers = () => {
